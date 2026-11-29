@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.claude/
+.cursor/
+workspace/*
+!workspace/.gitkeep
